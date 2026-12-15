@@ -14,3 +14,4 @@ manus ai - lovable.
 
 GIT - Version control - https://git-scm.com/install/windows
 
+We can start the the process.
